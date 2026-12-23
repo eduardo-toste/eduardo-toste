@@ -1,6 +1,0 @@
-.venv/
-__pycache__/
-*.pyc
-contrib-heatmap.svg
-data/contributions.json
-modelcard.svg
